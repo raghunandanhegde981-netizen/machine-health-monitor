@@ -1,0 +1,31 @@
+{
+  "precision": 0.9118,
+  "recall": 0.4559,
+  "f1_score": 0.6078,
+  "roc_auc": 0.9636,
+  "pr_auc": 0.7762,
+  "confusion_matrix": {
+    "labels": {
+      "0": "No failure",
+      "1": "Failure"
+    },
+    "true_negative": 1929,
+    "false_positive": 3,
+    "false_negative": 37,
+    "true_positive": 31,
+    "matrix": [
+      [
+        1929,
+        3
+      ],
+      [
+        37,
+        31
+      ]
+    ]
+  },
+  "support": {
+    "no_failure": 1932,
+    "failure": 68
+  }
+}

@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit secrets and local settings
+.streamlit/secrets.toml
+
+# Environment files
+.env
+.env.*
+
+# Raw and processed data (keep validated dataset for cloud deploy)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/ai4i2020.csv
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated model artifacts and reports (keep trained models & reports for deploy)
+!models/*.joblib
+!models/*.json
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+!reports/analytics.py
+!reports/model_metrics.json
+!reports/confusion_matrix.png
+
+# Local database, test outputs, and logs
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+logs/
+test_output.txt
+test_results*.txt
+
+# Notebooks and editor files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

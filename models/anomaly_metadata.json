@@ -1,0 +1,75 @@
+{
+  "model_type": "IsolationForest",
+  "model_file": "models\\anomaly_model.joblib",
+  "trained_at_utc": "2026-11-24T07:15:02.796888+00:00",
+  "random_seed": 42,
+  "contamination": 0.05,
+  "dataset_source": "data\\raw\\ai4i2020.csv",
+  "dataset_records": 10000,
+  "train_records": 10000,
+  "feature_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "encoded_feature_names": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Type_H",
+    "Type_L",
+    "Type_M"
+  ],
+  "input_ranges": {
+    "Air temperature [K]": {
+      "min": 295.3,
+      "max": 304.5,
+      "median": 300.1
+    },
+    "Process temperature [K]": {
+      "min": 305.7,
+      "max": 313.8,
+      "median": 310.1
+    },
+    "Rotational speed [rpm]": {
+      "min": 1168.0,
+      "max": 2886.0,
+      "median": 1503.0
+    },
+    "Torque [Nm]": {
+      "min": 3.8,
+      "max": 76.6,
+      "median": 40.1
+    },
+    "Tool wear [min]": {
+      "min": 0.0,
+      "max": 253.0,
+      "median": 107.0
+    }
+  },
+  "product_types": [
+    "L",
+    "M",
+    "H"
+  ],
+  "decision_bands": {
+    "severe_max": -0.020464710434095933,
+    "unusual_max": 2.3281124071758072e-17
+  },
+  "training_stats": {
+    "anomaly_count": 500,
+    "total_records": 10000,
+    "anomaly_rate": 0.05
+  },
+  "note": "Isolation Forest output measures deviation from normal operating patterns. It is NOT a failure probability.",
+  "artifact_paths": {
+    "anomaly_model": "models\\anomaly_model.joblib",
+    "preprocessing_transformer": "models\\preprocessing_transformer.joblib",
+    "feature_metadata": "models\\feature_metadata.json"
+  }
+}

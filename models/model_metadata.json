@@ -1,0 +1,114 @@
+{
+  "model_type": "RandomForestClassifier",
+  "model_file": "models\\failure_model.joblib",
+  "trained_at_utc": "2026-11-24T07:14:58.077438+00:00",
+  "random_seed": 42,
+  "dataset_source": "data\\raw\\ai4i2020.csv",
+  "dataset_records": 10000,
+  "dataset_columns": 14,
+  "test_size": 0.2,
+  "train_records": 8000,
+  "test_records": 2000,
+  "target_column": "Machine failure",
+  "target_distribution": {
+    "no_failure": 9661,
+    "failure": 339
+  },
+  "train_target_distribution": {
+    "no_failure": 7729,
+    "failure": 271
+  },
+  "test_target_distribution": {
+    "no_failure": 1932,
+    "failure": 68
+  },
+  "feature_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "encoded_feature_names": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Type_H",
+    "Type_L",
+    "Type_M"
+  ],
+  "input_ranges": {
+    "Air temperature [K]": {
+      "min": 295.3,
+      "max": 304.5,
+      "median": 300.1
+    },
+    "Process temperature [K]": {
+      "min": 305.7,
+      "max": 313.8,
+      "median": 310.1
+    },
+    "Rotational speed [rpm]": {
+      "min": 1168.0,
+      "max": 2886.0,
+      "median": 1503.0
+    },
+    "Torque [Nm]": {
+      "min": 3.8,
+      "max": 76.6,
+      "median": 40.1
+    },
+    "Tool wear [min]": {
+      "min": 0.0,
+      "max": 253.0,
+      "median": 107.0
+    }
+  },
+  "product_types": [
+    "L",
+    "M",
+    "H"
+  ],
+  "class_weight": "balanced",
+  "metrics": {
+    "precision": 0.9118,
+    "recall": 0.4559,
+    "f1_score": 0.6078,
+    "roc_auc": 0.9636,
+    "pr_auc": 0.7762,
+    "confusion_matrix": {
+      "labels": {
+        "0": "No failure",
+        "1": "Failure"
+      },
+      "true_negative": 1929,
+      "false_positive": 3,
+      "false_negative": 37,
+      "true_positive": 31,
+      "matrix": [
+        [
+          1929,
+          3
+        ],
+        [
+          37,
+          31
+        ]
+      ]
+    },
+    "support": {
+      "no_failure": 1932,
+      "failure": 68
+    }
+  },
+  "artifact_paths": {
+    "failure_model": "models\\failure_model.joblib",
+    "preprocessing_transformer": "models\\preprocessing_transformer.joblib",
+    "feature_metadata": "models\\feature_metadata.json",
+    "model_metrics": "reports\\model_metrics.json",
+    "confusion_matrix": "reports\\confusion_matrix.png"
+  }
+}

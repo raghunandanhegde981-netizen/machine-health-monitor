@@ -1,0 +1,80 @@
+{
+  "input_feature_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "categorical_feature_columns": [
+    "Type"
+  ],
+  "numerical_feature_columns": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "identifier_columns": [
+    "UDI",
+    "Product ID"
+  ],
+  "target_column": "Machine failure",
+  "failure_mode_columns": [
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "encoded_feature_names": [
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Type_H",
+    "Type_L",
+    "Type_M"
+  ],
+  "product_types": [
+    "L",
+    "M",
+    "H"
+  ],
+  "product_type_labels": {
+    "L": "Low quality variant",
+    "M": "Medium quality variant",
+    "H": "High quality variant"
+  },
+  "input_ranges": {
+    "Air temperature [K]": {
+      "min": 295.3,
+      "max": 304.5,
+      "median": 300.1
+    },
+    "Process temperature [K]": {
+      "min": 305.7,
+      "max": 313.8,
+      "median": 310.1
+    },
+    "Rotational speed [rpm]": {
+      "min": 1168.0,
+      "max": 2886.0,
+      "median": 1503.0
+    },
+    "Torque [Nm]": {
+      "min": 3.8,
+      "max": 76.6,
+      "median": 40.1
+    },
+    "Tool wear [min]": {
+      "min": 0.0,
+      "max": 253.0,
+      "median": 107.0
+    }
+  },
+  "random_seed": 42
+}
